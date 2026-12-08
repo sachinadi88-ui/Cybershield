@@ -1,12 +1,12 @@
 import { GoogleGenAI, Type } from '@google/genai';
-import { analyzeUrlsInText, type UrlAnalysisSummary } from './urlAnalyzer';
+import { analyzeUrlsInText, type UrlAnalysisSummary } from './urlAnalyzer.js';
 import {
   detectLanguageFromText,
   getLanguageInfo,
   getLocalizedScamCopy,
   type DetectedLanguageInfo,
   type LocalizedScamCopy,
-} from './languageUtils';
+} from './languageUtils.js';
 
 export type SupportedLanguage = string;
 export type CanonicalRiskLevel = 'No Risk' | 'Low Risk' | 'Medium Risk' | 'High Risk' | 'Uncertain';

@@ -1,4 +1,4 @@
-import { AWARENESS_VIDEOS, type AwarenessVideoTopic } from '../src/data/awarenessVideos';
+import { AWARENESS_VIDEOS, type AwarenessVideoTopic } from '../src/data/awarenessVideos.js';
 
 export const EXTRA_AWARENESS_VIDEOS: AwarenessVideoTopic[] = [
   {
